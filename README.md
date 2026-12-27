@@ -42,15 +42,6 @@ Runs a one-day Kali Linux security workshop, with three rounds from basic to adv
 
 **More to look at:** [CrowdSafe AI](https://github.com/yogeshwardev/Crowed-mag), a 3D crowd safety simulator · [Smash Karts 3D](https://github.com/yogeshwardev/smash-karts-Game-), a browser kart game · [SkillForge Academy](https://github.com/yogeshwardev/Benzo), a learning platform
 
-## Coursework
-
-| Subject | What's inside |
-|---|---|
-| [Design and Analysis of Algorithms](https://github.com/yogeshwardev/DAA) | Lab work and course assessments |
-| [Digital Forensics](https://github.com/yogeshwardev/CSA6102-Digital_forensics-) | Python labs on evidence collection, email headers and network traffic |
-| [Threat Intelligence and Network Security](https://github.com/yogeshwardev/csa6301_Thread_intelligence_network_security) | Python labs on intrusion detection, encryption and a mini SIEM |
-| [DevSecOps](https://github.com/yogeshwardev/DevSecOps) | R exercises on SAST, DAST, IaC and CI/CD security |
-
 ## Tools I use
 
 | Area | Tools |
